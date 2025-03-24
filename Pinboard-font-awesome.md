@@ -1,12 +1,12 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/pinboard/wiki)
+### [Back To Home](https://github.com/CityOfPhiladelphia/vue3-pinboard/wiki)
 
-### Pinboard and Font Awesome
+### vue3-pinboard and Font Awesome
 
-When you use the pinboard framework, you do not HAVE TO have access to font awesome pro libraries.  Some free font awesome libraries are automatically imported.
+When you use the vue3-pinboard framework, you do not HAVE TO have access to font awesome pro libraries.  Some free font awesome libraries are automatically imported.
 
 If you DO have access to font awesome pro libraries, you can add them to your package.json file dependencies, and use whatever you want out of them in your custom intro page or custom cards.
 
-There are some pro icons that the pinboard framework tries to use, if they are available:
+There are some pro icons that the vue3-pinboard framework tries to use, if they are available:
 
 |icon|pro library|
 |---|---|

@@ -1,6 +1,6 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/pinboard/wiki)
+### [Back To Home](https://github.com/CityOfPhiladelphia/vue3-pinboard/wiki)
 
-### Pinboard Refine Panel
+### vue3-pinboard Refine Panel
 
 The Refine Panel lets a user check a box to refine the locations shown in the Locations Panel and Map Panel.
 
@@ -30,7 +30,7 @@ categoryField_array is the default; you do not HAVE to have this section in your
       value: function(item) { return item.attributes.category_type },
     },
 
-The default value for the field (based on the first apps made with pinboard) is "services_offered".
+The default value for the field (based on the first apps made with vue3-pinboard) is "services_offered".
 
 ![immigrant resource finder refine panel](https://mapboard-images.s3.amazonaws.com/pinboard/RefinePanel_Immigrant.JPG)
 
@@ -153,6 +153,6 @@ Radiobuttons are considered "independent" groups, and checkboxes are considered 
 
 ### multipleDependentFieldGroups
 
-This has so far only been developed in prototyping improvements to @phila/pinboard.  This option allows checkboxes that are dependent on radiobuttons within the same column.
+This has so far only been developed in prototyping improvements to @phila/vue3-pinboard.  This option allows checkboxes that are dependent on radiobuttons within the same column.
 
 ![multiple dependent field groups refine panel](https://mapboard-images.s3.amazonaws.com/pinboard/multipleDependentFieldGroups.png)

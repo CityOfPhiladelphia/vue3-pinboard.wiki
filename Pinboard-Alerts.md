@@ -1,6 +1,6 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/pinboard/wiki)
+### [Back To Home](https://github.com/CityOfPhiladelphia/vue3-pinboard/wiki)
 
-### Pinboard Alerts
+### vue3-pinboard Alerts
 
 ### Alerts in the config
 

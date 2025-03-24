@@ -1,8 +1,8 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/pinboard/wiki)
+### [Back To Home](https://github.com/CityOfPhiladelphia/vue3-pinboard/wiki)
 
-### Pinboard i18n
+### vue3-pinboard i18n
 
-When you use the pinboard framework, a system for displaying translations of your site is built in.
+When you use the vue3-pinboard framework, a system for displaying translations of your site is built in.
 
 #### Enabling i18n
 
@@ -18,7 +18,7 @@ This will add the [@phila/phila-ui](https://www.npmjs.com/package/@phila/phila-u
 
 #### Built-in i18n config
 
-Anywhere that pinboard has a built-in place for text that should change with the language selection, a built-in set of values is included in pinboard for the following languages:
+Anywhere that vue3-pinboard has a built-in place for text that should change with the language selection, a built-in set of values is included in vue3-pinboard for the following languages:
 
 * English
 * Spanish
@@ -37,7 +37,7 @@ For instance, in mobile mode a button appears for switching back and forth betwe
 
 ![](https://mapboard-images.s3.amazonaws.com/pinboard/ViewList.JPG)
 
-Because this button is built-in to pinboard, the built-in i18n functionality of pinboard includes text for these buttons for the 6 languages listed above.
+Because this button is built-in to vue3-pinboard, the built-in i18n functionality of vue3-pinboard includes text for these buttons for the 6 languages listed above.
 
 * View map:
 

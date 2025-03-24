@@ -1,3 +1,3 @@
-### [Back To Home](https://github.com/CityOfPhiladelphia/pinboard/wiki)
+### [Back To Home](https://github.com/CityOfPhiladelphia/vue3-pinboard/wiki)
 
-### Pinboard Map Panel
+### vue3-pinboard Map Panel
