@@ -14,9 +14,9 @@ Here are tables of keys to parameters, subparameters, and sub-subparameters you 
 
 |parameter|subparameter|definition|
 |---|---|---|
+|`anySearch`||true by default, not required. if included and value is false, it will hide the sorting dropdowns from the locations panel.|
 |`allowZipcodeSearch`||Allows searching by zipcode.|
 |`allowPrint`||Allows printing.|
-|`showBuffers`||When you search by address or zipcode, it shows a zone around the pin or polygon where the search takes place.|
 |`retractableRefine`||Makes the refine panel retractable.|
 ||||
 ||||
@@ -26,7 +26,7 @@ Here are tables of keys to parameters, subparameters, and sub-subparameters you 
 |`app`|`logoAlt`|ex: `'City of Philadelphia'`|
 |`app`|`type`|This parameter depends on whether your app runs off a single dataSource, or multiple.<br><br>If there is a single dataSource use it's name, if there are multiple dataSources use `compiled`|
 |`app`|`title`|The app title is only defined here if you have not enabled i18n.|
-|`app`|`subtitle`|The app subtitle is only defined here if you have not enabled i18n.|
+|`app`|`subtitle`|The app subtitle is only defined here if you have not enabled i18n.  If you are using i18n, you have to specify here 'i18n', so that if there is no subtitle at all, it can hide the i18n path.|
 ||||
 ||||
 |`searchBar`||This is only used if i18n is not used.<br><br>A parameter for configuring the search bar in the app.<br><br>A single search bar to be used for searching addresses, keywords, etc.|
