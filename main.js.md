@@ -59,15 +59,17 @@ Here are tables of keys to parameters, subparameters, and sub-subparameters you 
 |`hiddenRefine`||used just like `refine.categoryField`.  <br><br>Allows you to filter points out of the data based on a field value, without putting that category in the refine panel as a checkbox.|
 ||||
 ||||
-|`markerType` (optional)||ex: `'circle-marker'`|
-||||
-||||
-|`circleMarkers` (optional)||a parameter for setting up circle-markers|
-|`circleMarkers`|`color`|if all circles should be the same color, ex: `'#FF9D14'`|
-|`circleMarkers`|`circleColors`|if circles should have different colors based on sections defined elsewhere in main.js<br>ex:<br>`{'Food Site: #FF9D14', 'Senior Meal Site': '#D67D00',}`|
-|`circleMarkers`|`weight`|thickness of border, ex: `0`|
-|`circleMarkers`|`radius`|size of circles on a desktop, ex: `8`|
-|`circleMarkers`|`mobileRadius`|size of circles on a mobile device, ex: `12`|
+|`mapLayer`||mapLayer: {<br>
+    id: 'resources',<br>
+    source: 'resources',<br>
+    type: 'circle',<br>
+    paint: {<br>
+      'circle-radius': 7,<br>
+      'circle-color': '#9400c6',<br>
+      'circle-stroke-width': 1,<br>
+      'circle-stroke-color': 'white',<br>
+    }
+  }|
 ||||
 ||||
 |`baseConfig`||a url for a location with more configuration|
@@ -80,10 +82,6 @@ Here are tables of keys to parameters, subparameters, and sub-subparameters you 
 |`footer`|`'HowToUse'`|ex: `'false'`|
 |`footer`|`'OtherLinks[key].text'`|ex: 'View accessible list of site locations'|
 |`footer`|`'OtherLinks[key].link'`|a url|
-||||
-||||
-|`router`||a parameter for setting the router|
-|`router`|`enabled`|`true` or `false`.<br><br>This is a somewhat vestigial option in vue3-pinboard, related to how routing works in other @phila frameworks like [mapboard](https://github.com/CityOfPhiladelphia/mapboard) and [layerboard](https://github.com/CityOfPhiladelphia/layerboard).<br><br>You should use `false` for vue3-pinboard apps, as the route is used by the framework automatically for querying.|
 ||||
 ||||
 |`projection`||if the data uses latlng use `'4326'`, if it uses state-plane use `'3857'`|
