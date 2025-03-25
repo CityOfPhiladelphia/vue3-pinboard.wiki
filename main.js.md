@@ -59,10 +59,7 @@ Here are tables of keys to parameters, subparameters, and sub-subparameters you 
 |`hiddenRefine`||used just like `refine.categoryField`.  <br><br>Allows you to filter points out of the data based on a field value, without putting that category in the refine panel as a checkbox.|
 ||||
 ||||
-|`mapLayer`||mapLayer: {<br>id: 'resources',<br>source: 'resources',<br>type: 'circle',<br>paint: {<br>'circle-radius': 7,<br>'circle-color': '#9400c6',<br>'circle-stroke-width': 1,<br>'circle-stroke-color': 'white',<br>}<br>}|
-||||
-||||
-|`baseConfig`||a url for a location with more configuration|
+|`mapLayer`||{<br>id: 'resources',<br>source: 'resources',<br>type: 'circle',<br>paint: {<br>'circle-radius': 7,<br>'circle-color': '#9400c6',<br>'circle-stroke-width': 1,<br>'circle-stroke-color': 'white',<br>}<br>}|
 ||||
 ||||
 |`dataSources`||See [datasources info in the mapboard wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki/dataSources)|
@@ -74,7 +71,7 @@ Here are tables of keys to parameters, subparameters, and sub-subparameters you 
 |`footer`|`'OtherLinks[key].link'`|a url|
 ||||
 ||||
-|`projection`||if the data uses latlng use `'4326'`, if it uses state-plane use `'3857'`|
+|`projection`||if the data uses latlng use `'4326'`, if it uses state-plane use `'3857'`  Default is `'4326'`|
 ||||
 ||||
 |`infoCircles` (optional)||Allows you to put a tool-tip info-circle on any of your refine categories<br><br>!['infoCircles'](https://mapboard-images.s3.amazonaws.com/pinboard/infoCircles.jpg)|
