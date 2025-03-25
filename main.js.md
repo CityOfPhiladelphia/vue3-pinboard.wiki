@@ -59,17 +59,7 @@ Here are tables of keys to parameters, subparameters, and sub-subparameters you 
 |`hiddenRefine`||used just like `refine.categoryField`.  <br><br>Allows you to filter points out of the data based on a field value, without putting that category in the refine panel as a checkbox.|
 ||||
 ||||
-|`mapLayer`||mapLayer: {<br>
-    id: 'resources',<br>
-    source: 'resources',<br>
-    type: 'circle',<br>
-    paint: {<br>
-      'circle-radius': 7,<br>
-      'circle-color': '#9400c6',<br>
-      'circle-stroke-width': 1,<br>
-      'circle-stroke-color': 'white',<br>
-    }
-  }|
+|`mapLayer`||mapLayer: {<br>id: 'resources',<br>source: 'resources',<br>type: 'circle',<br>paint: {<br>'circle-radius': 7,<br>'circle-color': '#9400c6',<br>'circle-stroke-width': 1,<br>'circle-stroke-color': 'white',<br>}<br>}|
 ||||
 ||||
 |`baseConfig`||a url for a location with more configuration|
