@@ -29,9 +29,11 @@ Here are tables of keys to parameters, subparameters, and sub-subparameters you 
 |`app`|`subtitle`|The app subtitle is only defined here if you have not enabled i18n.  If you are using i18n, you have to specify here 'i18n', so that if there is no subtitle at all, it can hide the i18n path.|
 ||||
 ||||
-|`searchBar`||This is only used if i18n is not used.<br><br>A parameter for configuring the search bar in the app.<br><br>A single search bar to be used for searching addresses, keywords, etc.|
-|`searchBar`|`searchTypes`|An array of options for searching, ex. `['keyword', 'address']`.  If you use a single value, only that option will be used for searching.  The default is `['address', 'keyword']`|
-|`searchBar`|`placeholderText`|If not using i18n, you can set placeholder text here. ex: `'Search by address'`.  The default is simply `Search`|
+|`searchBar`||A parameter for configuring the search bar in the app.<br><br>A single search bar to be used for searching addresses, keywords, etc.|
+|`searchBar`|`searchTypes`|An array of options for searching, ex. `[ 'address', 'keyword' ]`.  If you use a single value, only that option will be used for searching.|
+|`searchBar`|`searchDistance`|The distance, in miles, used for searching by address or zipcode.  Default is 1.|
+|`searchBar`|`fuseThreshold`|[Fuse](https://www.fusejs.io/) is used for fuzzy searching.  The lower the value, the less fuzzy the search is.  Default is 0.2|
+|`searchBar`|`fuseDistance`|The fuse distance should be set high if the fields used in fuzzy search have very long text.  Default is 100.|
 ||||
 ||||
 |`tags` (optional)||A parameter for setting up tags if your tags are based on values of multiple fields in your data.  The easier way to do it is to have a field in your data called 'tags' which holds an array of tags.|
