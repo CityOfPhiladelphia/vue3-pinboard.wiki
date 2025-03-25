@@ -43,14 +43,15 @@ Here are tables of keys to parameters, subparameters, and sub-subparameters you 
 ||||
 |`locationInfo` (optional)||A parameter for setting things about the database items (the locations).|
 |`locationInfo`|`siteName`|The database field that contains the value used as the name of each location in the Location Panel.<br><br>If the attributes of the locations are at the top level in the database, it can be a simple value.  The default is `organization_name`.<br><br>For any database that has the attributes in a sectioned off part of the database, it should be a function that leads to that location, ex:<br><br>`function(item){ return item.properties.test_location_nameoperator; },`|
-|`locationInfo`|`siteNameField`|This has to be a string, and just has to be the field name for the field containing the site name.  It is for making the popups work.  So this would just be `test_location_nameoperator` for the example above|
+|`locationInfo`|`siteNameField`|This has to be a string, and just has to be the field name for the field containing the site name.  It is for making the popups work.  So this would just be `'test_location_nameoperator'` for the example above|
 ||||
 ||||
 |`refine` (optional)||A parameter for setting up the [Refine Panel](https://github.com/CityOfPhiladelphia/vue3-pinboard/wiki/Pinboard-Refine-Panel)<br><br>|
 |`refine`|`type`|there are five options:<br>`'categoryField_array'` (default)<br>`'categoryField_value'`<br>`'multipleFields'`<br>`'multipleFieldGroups'`<br>`'multipleDependentFieldGroups'`|
-|`refine`|`value`||
-|`refine`|`multipleFieldGroups`<br>`[groupName]`<br>`[groupItem]`<br>`[unique_key]`||
-|`refine`|`multipleFieldGroups`<br>`[groupName]`<br>`[groupItem]`<br>`[value]`||
+|`refine`|`value`|This is for categoryField_array and categoryField_value types|
+|`refine`|`multipleFieldGroups`<br>`[groupName]`<br>`'radio'` or `'checkbox'`<br>`unique_key`|This is so that no 2 filters can get mixed up|
+|`refine`|`multipleFieldGroups`<br>`[groupName]`<br>`'radio'` or `'checkbox'`<br>`i18n_key`|This is so that the value showing in the refine panel can be translated|
+|`refine`|`multipleFieldGroups`<br>`[groupName]`<br>`'radio'` or `'checkbox'`<br>`value`|This is for a function that should return `true` for points that should not be filtered off|
 ||||
 ||||
 |`hiddenRefine`||used just like `refine.categoryField`.  <br><br>Allows you to filter points out of the data based on a field value, without putting that category in the refine panel as a checkbox.|
