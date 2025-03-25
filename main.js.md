@@ -48,10 +48,12 @@ Here are tables of keys to parameters, subparameters, and sub-subparameters you 
 ||||
 |`refine` (optional)||A parameter for setting up the [Refine Panel](https://github.com/CityOfPhiladelphia/vue3-pinboard/wiki/Pinboard-Refine-Panel)<br><br>|
 |`refine`|`type`|there are five options:<br>`'categoryField_array'` (default)<br>`'categoryField_value'`<br>`'multipleFields'`<br>`'multipleFieldGroups'`<br>`'multipleDependentFieldGroups'`|
+|`refine`|`columns`|`true` if you want the refine options to be vertical|
 |`refine`|`value`|This is for categoryField_array and categoryField_value types|
 |`refine`|`multipleFieldGroups`<br>`[groupName]`<br>`'radio'` or `'checkbox'`<br>`unique_key`|This is so that no 2 filters can get mixed up|
 |`refine`|`multipleFieldGroups`<br>`[groupName]`<br>`'radio'` or `'checkbox'`<br>`i18n_key`|This is so that the value showing in the refine panel can be translated|
 |`refine`|`multipleFieldGroups`<br>`[groupName]`<br>`'radio'` or `'checkbox'`<br>`value`|This is for a function that should return `true` for points that should not be filtered off|
+|`refine`|`multipleFieldGroups`<br>`[groupName]`<br>`columns`|If columns is set above, here set the NUMBER of columns.  THIS HAS TO COME AFTER THE `'radio'` or `'checkbox'` SECTION.|
 ||||
 ||||
 |`hiddenRefine`||used just like `refine.categoryField`.  <br><br>Allows you to filter points out of the data based on a field value, without putting that category in the refine panel as a checkbox.|
