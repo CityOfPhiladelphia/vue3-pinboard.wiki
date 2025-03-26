@@ -18,7 +18,7 @@ Here are tables of keys to parameters, subparameters, and sub-subparameters you 
 |`allowZipcodeSearch`||Allows searching by zipcode.|
 |`allowPrint`||Allows printing.|
 |`retractableRefine`||Makes the refine panel retractable.|
-||||
+|`skipFuse`||Turns off fuzzy search|
 ||||
 ||||
 |`app`||A parameter for setting a few odds and ends about your app.|
