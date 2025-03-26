@@ -1,3 +1,5 @@
+# Todo List
 
 main.js:
-what does printView: false do?  Can it be eliminated
+
+what does printView: false do?  Can it be eliminated?
