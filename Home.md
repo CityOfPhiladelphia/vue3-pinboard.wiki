@@ -26,3 +26,7 @@ The following pages include all instructions for creating an app using vue3-pinb
 ## Behind the Scenes
 
 See notes specific to [vue3-pinboard development here](https://github.com/CityOfPhiladelphia/vue3-pinboard/wiki/Pinboard-Development)
+
+## Todo for this wiki
+
+[todo list](https://github.com/CityOfPhiladelphia/vue3-pinboard/wiki/Todo)
