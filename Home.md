@@ -8,6 +8,12 @@ vue3-pinboard is a framework for creating apps for investigating a single data l
 
 The source code is all ES6 JavaScript, and uses the [Vue](https://vuejs.org/) framework.
 
+## Default Data Structures
+
+Some of the ways that the data for any finder should follow are described here:
+
+[Hours](https://github.com/CityOfPhiladelphia/vue3-pinboard/wiki/Hours)
+
 ## Reference Guide for Building an App
 
 The following pages include all instructions for creating an app using vue3-pinboard:
