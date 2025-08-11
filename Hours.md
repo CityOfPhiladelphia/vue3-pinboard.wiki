@@ -2,7 +2,12 @@
 
 ## How to structure hours
 
-In order to format time correctly (ex. 12:30 p.m., instead of 12:30pm), and to allow querying data by time of day that it is open, hours should be kept in the following format:
+The following structure should be used in order to:
+
+1. format time correctly (ex. 12:30 p.m., instead of 12:30pm)
+2. allow querying data by time of day that it is open
+3. allow specifying when a lunch break will close a location
+4. allow for specific exceptions to a rule to be shown
 
     "hours_mon_start1": null,
     "hours_mon_end1": null,
