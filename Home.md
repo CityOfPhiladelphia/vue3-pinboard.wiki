@@ -12,8 +12,8 @@ The source code is all ES6 JavaScript, and uses the [Vue](https://vuejs.org/) fr
 
 Some of the ways that the data for any finder should follow are described here:
 
-[Basic data and address structure](https://github.com/CityOfPhiladelphia/vue3-pinboard/wiki/BasicDataAndAddresses)
-[Hours](https://github.com/CityOfPhiladelphia/vue3-pinboard/wiki/Hours)
+* [Basic data and address structure](https://github.com/CityOfPhiladelphia/vue3-pinboard/wiki/BasicDataAndAddresses)
+* [Hours](https://github.com/CityOfPhiladelphia/vue3-pinboard/wiki/Hours)
 
 ## Reference Guide for Building an App
 
