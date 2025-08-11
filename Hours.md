@@ -26,16 +26,16 @@ The following structure should be used in order to handle those issues:
     "hours_wed_start2": null,
     "hours_wed_end2": null,
     "hours_wed_exceptions": null,
-    "hours_thurs_start1": "10:30",
-    "hours_thurs_end1": "12:45",
+    "hours_thurs_start1": "14:00",
+    "hours_thurs_end1": "18:00",
     "hours_thurs_start2": null,
     "hours_thurs_end2": null,
-    "hours_thurs_exceptions": "Open on first and third Thursdays of the month",
-    "hours_fri_start1": null,
-    "hours_fri_end1": null,
+    "hours_thurs_exceptions": "Open on the second and fourth Thursday of the month",
+    "hours_fri_start1": "14:00",
+    "hours_fri_end1": "18:00",
     "hours_fri_start2": null,
     "hours_fri_end2": null,
-    "hours_fri_exceptions": null,
+    "hours_fri_exceptions": "Open on the second and fourth Friday of the month",
     "hours_sat_start1": null,
     "hours_sat_end1": null,
     "hours_sat_start2": null,
@@ -46,5 +46,7 @@ The following structure should be used in order to handle those issues:
     "hours_sun_start2": null,
     "hours_sun_end2": null,
     "hours_sun_exceptions": null,
+
+![](https://vue3-app-images.s3.us-east-1.amazonaws.com/vue3-pinboard/table_with_exceptions.png)
 
 
