@@ -2,12 +2,14 @@
 
 ## How to structure hours
 
-The following structure should be used in order to:
+Issues with showing time include:
 
-1. format time correctly (ex. 12:30 p.m., instead of 12:30pm)
-2. allow querying data by time of day that it is open
-3. allow specifying when a lunch break will close a location
-4. allow for specific exceptions to a rule to be shown
+* formatting time correctly (ex. 12:30 p.m., instead of 12:30pm)
+* allow querying data by time of day that it is open
+* allow specifying when a lunch break will close a location
+* allow for specific exceptions to a rule to be shown
+
+The following structure should be used in order to handle those issues:
 
     "hours_mon_start1": null,
     "hours_mon_end1": null,
