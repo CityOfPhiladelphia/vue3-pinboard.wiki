@@ -47,6 +47,12 @@ The following structure should be used in order to handle those issues:
     "hours_sun_end2": null,
     "hours_sun_exceptions": null,
 
+This example data can be used to create this table:
+
 ![](https://vue3-app-images.s3.us-east-1.amazonaws.com/vue3-pinboard/table_with_exceptions.png)
+
+And allow it to be filtered like this example:
+
+![](https://vue3-app-images.s3.us-east-1.amazonaws.com/vue3-pinboard/Time_of_day_filter.png)
 
 
