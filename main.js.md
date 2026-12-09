@@ -34,6 +34,7 @@ Here are tables of keys to parameters, subparameters, and sub-subparameters you 
 |`searchBar`|`searchDistance`|The distance, in miles, used for searching by address or zipcode.  Default is 1.|
 |`searchBar`|`fuseThreshold`|[Fuse](https://www.fusejs.io/) is used for fuzzy searching.  The lower the value, the less fuzzy the search is.  Default is 0.2|
 |`searchBar`|`fuseDistance`|The fuse distance should be set high if the fields used in fuzzy search have very long text.  Default is 100.|
+|`searchBar`|`addressSuggestions`|Set to `true` to show address suggestions as the user types an address. Uses the app's `gatewayClientId`. Default is `false`.|
 ||||
 ||||
 |`tags` (optional)||A parameter for setting up tags if your tags are based on values of multiple fields in your data.  The easier way to do it is to have a field in your data called 'tags' which holds an array of tags.|
